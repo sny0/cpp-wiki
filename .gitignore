@@ -1,0 +1,21 @@
+# Public repository allowlist. Everything is private unless explicitly allowed.
+*
+
+!.gitignore
+!README.md
+!mkdocs.yml
+!requirements.txt
+
+!.github/
+!.github/**
+
+!scripts/
+!scripts/**
+
+!docs/
+!docs/**
+docs/review_report.md
+
+!samples/
+!samples/**
+
